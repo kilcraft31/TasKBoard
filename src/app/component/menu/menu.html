@@ -1,42 +1,71 @@
-<div class="layout">
+<div class="app-layout">
   <main class="content">
     <router-outlet></router-outlet>
   </main>
 
-  <nav class="menu-vertical">
-    <h1>TasKBoard</h1>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <h1>TasKBoard</h1>
+      <div class="logo">
+        <i class="bi bi-grid-1x2-fill"></i>
+      </div>
+    </div>
 
-    <ul class="menu-principal">
-      <li>
-        <a routerLink="/dashboard" routerLinkActive="active">DashBoard</a>
-      </li>
-    </ul>
-
-    <div class="separator"></div>
-
-    <ul>
-      <li>
-        <a routerLink="/agenda" routerLinkActive="active">Agenda</a>
-      </li>
-      <li>
-        <a routerLink="/tache" routerLinkActive="active">Tâche</a>
-      </li>
-      <li>
-        <a routerLink="/mission" routerLinkActive="active">Mission</a>
-      </li>
-      <li>
-        <a routerLink="/note" routerLinkActive="active">Note</a>
-      </li>
-    </ul>
-    <div class="menu-bottom">
+    <div class="menu-section">
+    <span class="section-title">MENU PRINCIPAL</span>
       <ul>
         <li>
-          <a routerLink="/paramettre" routerLinkActive="active">Paramettre</a>
+          <a routerLink="/dashboard" routerLinkActive="active">
+            <i class="bi bi-grid"></i>
+              <span>DashBoard</span>
+          </a>
+        </li>
+      </ul>
+      <ul>
+        <li>
+          <a routerLink="/agenda" routerLinkActive="active">
+            <i class="bi bi-calendar3"></i>
+            <span>Agenda</span>
+          </a>
         </li>
         <li>
-          <a routerLink="/connection" routerLinkActive="active">Connection</a>
+          <a routerLink="/tache" routerLinkActive="active">
+            <i class="bi bi-check2-square"></i>
+            <span>Tâche</span>
+          </a>
+        </li>
+        <li>
+          <a routerLink="/mission" routerLinkActive="active">
+            <i class="bi bi-bullseye"></i>
+            <span>Mission</span>
+          </a>
+        </li>
+        <li>
+          <a routerLink="/note" routerLinkActive="active">
+            <i class="bi bi-journal-text"></i>
+            <span>Note</span>
+          </a>
         </li>
       </ul>
     </div>
+
+    <div class="sidebar-bottom">
+      <ul>
+        <li>
+          <a routerLink="/paramettre" routerLinkActive="active">
+            <i class="bi bi-gear"></i>
+            <span>Paramettre</span>
+          </a>
+        </li>
+        <li>
+          <a routerLink="/connection" routerLinkActive="active">
+            <i class="bi bi-box-arrow-down-right"></i>
+            <span>Connection</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+
   </nav>
+
 </div>

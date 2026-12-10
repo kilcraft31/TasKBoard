@@ -1,1 +1,12 @@
-/* You can add global styles to this file, and also import other style files */
+/* ===================================
+Varleur grlobal sur l'application
+=================================== */
+
+:root {
+  --accent-color: #3478e5;
+  --backgroud-color: #f1f3f7;
+  --sidebar-background: #ffffff;
+  --text-primary: #283246;
+  --text-secondary: #929aaa;
+  --hover-background: #f5f7fa;
+}
