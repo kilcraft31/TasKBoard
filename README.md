@@ -6,4 +6,4 @@ npm install bootstrap-icons
 ```
 
 A faire pour plus tard : 
-- continuer le design du menu à gauche
+- Faire la suite du CSS du menu

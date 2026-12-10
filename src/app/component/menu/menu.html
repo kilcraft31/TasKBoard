@@ -4,14 +4,15 @@
   </main>
 
   <nav class="sidebar">
+
+    <!-- Titre -->
     <div class="sidebar-header">
       <h1>TasKBoard</h1>
-      <div class="logo">
-        <i class="bi bi-grid-1x2-fill"></i>
-      </div>
     </div>
 
-    <div class="menu-section">
+
+    <!-- 1ere catégorie -->
+    <div class="menu-category">
     <span class="section-title">MENU PRINCIPAL</span>
       <ul>
         <li>
@@ -21,6 +22,12 @@
           </a>
         </li>
       </ul>
+    </div>
+
+    <div class="separator"></div>
+
+    <!-- 2de catégorie -->
+    <div class="menu-category">
       <ul>
         <li>
           <a routerLink="/agenda" routerLinkActive="active">
@@ -49,17 +56,20 @@
       </ul>
     </div>
 
+    <div class="separator"></div>
+
+    <!-- 3eme catégorie -->
     <div class="sidebar-bottom">
       <ul>
         <li>
-          <a routerLink="/paramettre" routerLinkActive="active">
+          <a routerLink="/parametre" routerLinkActive="active">
             <i class="bi bi-gear"></i>
-            <span>Paramettre</span>
+            <span>Paramètre</span>
           </a>
         </li>
         <li>
           <a routerLink="/connection" routerLinkActive="active">
-            <i class="bi bi-box-arrow-down-right"></i>
+            <i class="bi bi-box-arrow-in-right"></i>
             <span>Connection</span>
           </a>
         </li>

@@ -1,16 +1,16 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { Paramettre } from './paramettre';
+import { Parametre } from './parametre';
 
-describe('Paramettre', () => {
-  let component: Paramettre;
-  let fixture: ComponentFixture<Paramettre>;
+describe('Parametre', () => {
+  let component: Parametre;
+  let fixture: ComponentFixture<Parametre>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [Paramettre],
+      imports: [Parametre],
     }).compileComponents();
 
-    fixture = TestBed.createComponent(Paramettre);
+    fixture = TestBed.createComponent(Parametre);
     component = fixture.componentInstance;
     await fixture.whenStable();
   });

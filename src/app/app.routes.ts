@@ -3,7 +3,7 @@ import { Dashboard } from './pages/dashboard/dashboard';
 import { Agenda } from './pages/agenda/agenda';
 import { Connection } from './pages/connection/connection';
 import { Mission } from './pages/mission/mission';
-import { Paramettre } from './pages/paramettre/paramettre';
+import { Parametre } from './pages/parametre/parametre';
 import { Tache } from './pages/tache/tache';
 import { Note } from './pages/note/note';
 
@@ -13,7 +13,7 @@ export const routes: Routes = [
   { path: 'connection', component: Connection },
   { path: 'mission', component: Mission },
   { path: 'note', component: Note },
-  { path: 'paramettre', component: Paramettre },
+  { path: 'parametre', component: Parametre },
   { path: 'tache', component: Tache},
 
   {path: '', redirectTo: 'dashboard', pathMatch: 'full'},
