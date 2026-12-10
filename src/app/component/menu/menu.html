@@ -1,19 +1,42 @@
-<div>
-  <h1>TasKBoard</h1>
+<div class="layout">
+  <main class="content">
+    <router-outlet></router-outlet>
+  </main>
+
   <nav class="menu-vertical">
-    <ul>
-      <li><a>DashBoard</a></li>
+    <h1>TasKBoard</h1>
+
+    <ul class="menu-principal">
+      <li>
+        <a routerLink="/dashboard" routerLinkActive="active">DashBoard</a>
+      </li>
     </ul>
+
+    <div class="separator"></div>
+
     <ul>
-      <li><a>Agenda</a></li>
-      <li><a>Tâches</a></li>
-      <li><a>Mission</a></li>
-      <li><a>Notes</a></li>
+      <li>
+        <a routerLink="/agenda" routerLinkActive="active">Agenda</a>
+      </li>
+      <li>
+        <a routerLink="/tache" routerLinkActive="active">Tâche</a>
+      </li>
+      <li>
+        <a routerLink="/mission" routerLinkActive="active">Mission</a>
+      </li>
+      <li>
+        <a routerLink="/note" routerLinkActive="active">Note</a>
+      </li>
     </ul>
-    <!-- ------------------------ -->
-    <ul>
-      <li><a>Paramettre</a></li>
-      <li><a>Log In</a></li>
-    </ul>
+    <div class="menu-bottom">
+      <ul>
+        <li>
+          <a routerLink="/paramettre" routerLinkActive="active">Paramettre</a>
+        </li>
+        <li>
+          <a routerLink="/connection" routerLinkActive="active">Connection</a>
+        </li>
+      </ul>
+    </div>
   </nav>
 </div>
