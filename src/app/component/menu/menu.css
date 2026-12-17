@@ -122,7 +122,7 @@
 
   padding: 7px 7px;
 
-  color: #788294;
+  color: var(--link-text);
   background: transparent;
 
   border: 1px solid transparent;
@@ -133,7 +133,7 @@
 
 .sidebar a i {
   font-size: 18px;
-  color: #929aaa;
+  color: var(--link-text);
   transition: all 0.2s ease;
 }
 
@@ -143,8 +143,7 @@
 
 .sidebar a:hover {
   background: var(--hover-background);
-  border-color: color-mix(in srgb, var(--accent-color) 35%, white);
-  color: var(--accent-color);
+  border-color: color-mix(in srgb, var(--accent-color) 100%, white);
   font-weight: 700;
 }
 
