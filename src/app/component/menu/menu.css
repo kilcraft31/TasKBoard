@@ -41,13 +41,45 @@
   box-sizing: border-box;
   background: var(--sidebar-background);
 
-  border: 2px solid color-mix(in srgb, var(--accent-color));
+  border: 2px solid var(--accent-color);
 
   border-radius: 20px;
 
   box-shadow : 0 5px 25px rgba(30, 45, 70, 0.06);
 
   z-index: 1000;
+
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.sidebar-header,
+.menu-category,
+.sidebar-bottom,
+.separator {
+  flex-shrink: 0;
+}
+
+/* Fond de la barre */
+.sidebar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Curseur */
+.sidebar::-webkit-scrollbar-thumb {
+  background: #d1d8e3;
+  border-radius: 10px;
+}
+
+/* Survol du curseur */
+.sidebar::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-color);
+}
+
+/* Firefox */
+.sidebar {
+  scrollbar-width: thin;
+  scrollbar-color: #d1d8e3 transparent;
 }
 
 /* ============================= */
@@ -144,7 +176,7 @@
 .sidebar a:hover {
   background: var(--hover-background);
   border-color: color-mix(in srgb, var(--accent-color) 100%, white);
-  font-weight: 700;
+  color: #000000;
 }
 
 .sidebar a:hover i {
@@ -160,8 +192,7 @@
 
   border-color: var(--accent-color);
 
-  color: var(--accent-color);
-  font-weight: 700;
+  color: #000000;
 }
 
 .sidebar a.active i {
@@ -197,3 +228,62 @@
 }
 
 /* =============================== */
+
+
+
+
+/* ==========================
+   RESPONSIVE - TABLETTE
+========================== */
+
+@media screen and (max-width: 900px) {
+
+  .sidebar {
+    width: 215px;
+    left: 15px;
+    top: 15px;
+    bottom: 15px;
+  }
+
+  .content {
+    margin-left: 245px;
+    padding: 25px;
+  }
+
+}
+
+/* ==========================
+   RESPONSIVE - PETIT ÉCRAN
+========================== */
+
+@media screen and (max-width: 600px) {
+
+  .sidebar {
+    width: 190px;
+    left: 10px;
+    top: 10px;
+    bottom: 10px;
+
+    padding: 20px 12px;
+  }
+
+  .content {
+    margin-left: 210px;
+    padding: 15px;
+  }
+
+  .brand-title {
+    font-size: 19px;
+  }
+
+  .sidebar a {
+    font-size: 13px;
+    gap: 7px;
+  }
+
+  .sidebar a i {
+    font-size: 16px;
+  }
+
+}
+
